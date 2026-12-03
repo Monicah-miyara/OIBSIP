@@ -1,0 +1,4 @@
+,Raw coef (sales per +$1k),Standardised coef,RF permutation importance
+TV,0.045,3.919,1.401
+Radio,0.189,2.792,0.536
+Newspaper,0.003,-0.023,0.0
